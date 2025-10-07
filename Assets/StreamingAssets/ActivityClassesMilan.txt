@@ -1,0 +1,15 @@
+Bed_to_Toilet
+Chores
+Desk_Activity
+Dining_Rm_Activity
+Eve_Meds
+Guest_Bathroom
+Kitchen_Activity
+Leave_Home
+Master_Bathroom
+Meditate
+Watch_TV
+Sleep
+Read
+Morning_Meds
+Master_Bedroom_Activity
